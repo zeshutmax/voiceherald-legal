@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service - Voice Herald</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 20px; color: #333; }
+        h1 { color: #1a1a1a; border-bottom: 2px solid #ddd; padding-bottom: 10px; }
+        h2 { color: #2c2c2c; margin-top: 30px; }
+        .updated { color: #666; font-style: italic; }
+    </style>
+</head>
+<body>
+    <h1>Terms of Service</h1>
+    <p class="updated">Last Updated: February 12, 2026</p>
+    
+    <h2>1. Acceptance of Terms</h2>
+    <p>By accessing or using Voice Herald's application at social.voiceherald.com (the "App"), you agree to be bound by these Terms of Service. If you do not agree, do not use the App.</p>
+    
+    <h2>2. Description of Service</h2>
+    <p>Voice Herald provides an advertising management tool that allows users to create, manage, and optimize Meta (Facebook/Instagram) advertising campaigns through the Meta Marketing API. The App is intended for personal/business use by authorized users only.</p>
+    
+    <h2>3. Eligibility</h2>
+    <p>You must be at least 18 years old to use this App. By using the App, you represent that you are of legal age and have the authority to enter into these Terms on behalf of yourself or your business.</p>
+    
+    <h2>4. Account Registration and Security</h2>
+    <p><strong>Account:</strong> You must connect your Meta Business account to use our services. You are responsible for maintaining the confidentiality of your API tokens and credentials.</p>
+    
+    <p><strong>Security:</strong> You are responsible for all activities that occur under your account. Notify us immediately of any unauthorized use or security breach.</p>
+    
+    <h2>5. Acceptable Use</h2>
+    <p>You agree to use the App only for lawful purposes and in accordance with these Terms. You agree NOT to:</p>
+    <ul>
+        <li>Use the App in violation of any applicable laws or regulations</li>
+        <li>Violate Meta's Platform Policies or Advertising Policies</li>
+        <li>Create ads containing false, misleading, or deceptive content</li>
+        <li>Create ads that promote illegal products or services</li>
+        <li>Attempt to circumvent any security measures or access controls</li>
+        <li>Use the App to send spam or unsolicited communications</li>
+        <li>Interfere with or disrupt the integrity of the App or Meta's systems</li>
+        <li>Reverse engineer or attempt to extract source code from the App</li>
+    </ul>
+    
+    <h2>6. Meta Platform Terms</h2>
+    <p>Your use of our App to manage Meta ads is also subject to Meta's Terms of Service and Platform Policies:</p>
+    <ul>
+        <li><a href="https://www.facebook.com/legal/terms">Meta Terms of Service</a></li>
+        <li><a href="https://www.facebook.com/policies/ads/">Meta Advertising Policies</a></li>
+        <li><a href="https://developers.facebook.com/policy/">Meta Platform Policy</a></li>
+    </ul>
+    <p>Violations of Meta's policies through our App may result in suspension of your Meta ad account and our services.</p>
+    
+    <h2>7. Intellectual Property</h2>
+    <p><strong>Our IP:</strong> The App, including all software, designs, text, graphics, and other content, is owned by Voice Herald and protected by intellectual property laws.</p>
+    
+    <p><strong>Your Content:</strong> You retain ownership of your ad content, images, and text. By using the App, you grant us a license to use this content solely for the purpose of providing our services.</p>
+    
+    <h2>8. Fees and Payment</h2>
+    <p>Current pricing and payment terms are provided separately in your service agreement or subscription plan. You are responsible for all advertising spend charged directly by Meta to your ad account.</p>
+    
+    <h2>9. Termination</h2>
+    <p><strong>By You:</strong> You may stop using the App and revoke API permissions at any time.</p>
+    
+    <p><strong>By Us:</strong> We may suspend or terminate your access if you violate these Terms or if required by law or Meta's policies.</p>
+    
+    <p>Upon termination, your access to the App will cease, but ads created through the App will remain active in your Meta account unless you delete them separately.</p>
+    
+    <h2>10. Disclaimers</h2>
+    <p>THE APP IS PROVIDED "AS IS" WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED. WE DO NOT GUARANTEE:</p>
+    <ul>
+        <li>That the App will be uninterrupted or error-free</li>
+        <li>That ad campaigns will achieve specific results or ROI</li>
+        <li>That the App is compatible with all systems or devices</li>
+        <li>That data will not be lost or corrupted</li>
+    </ul>
+    
+    <h2>11. Limitation of Liability</h2>
+    <p>TO THE MAXIMUM EXTENT PERMITTED BY LAW, VOICE HERALD SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING OUT OF YOUR USE OF THE APP, INCLUDING LOST PROFITS OR ADVERTISING SPEND.</p>
+    
+    <p>Our total liability shall not exceed the amount you paid us (if any) in the 12 months preceding the claim.</p>
+    
+    <h2>12. Indemnification</h2>
+    <p>You agree to indemnify and hold Voice Herald harmless from any claims, damages, or expenses arising from your use of the App, violation of these Terms, or violation of any third-party rights.</p>
+    
+    <h2>13. Governing Law</h2>
+    <p>These Terms shall be governed by the laws of [Your Country/State], without regard to conflict of law principles.</p>
+    
+    <h2>14. Changes to Terms</h2>
+    <p>We may modify these Terms at any time. Continued use of the App after changes constitutes acceptance of the new Terms. We will notify you of material changes.</p>
+    
+    <h2>15. Severability</h2>
+    <p>If any provision of these Terms is found invalid or unenforceable, the remaining provisions will continue in effect.</p>
+    
+    <h2>16. Contact Information</h2>
+    <p>For questions about these Terms, contact us at:</p>
+    <p>Email: legal@voiceherald.com<br>
+    Website: https://voiceherald.com</p>
+    
+    <h2>17. Entire Agreement</h2>
+    <p>These Terms constitute the entire agreement between you and Voice Herald regarding the App and supersede all prior agreements.</p>
+</body>
+</html>
